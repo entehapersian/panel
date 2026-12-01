@@ -14,7 +14,7 @@ env:
 jobs:
     generate-changelog:
         if: ${{ github.event_name == 'release' }}
-        runs-on: ubuntu-latest
+        runs-on: runcloud-standard-4
         # Only this job rewrites release notes (`gh release edit`).
         permissions:
             contents: write
@@ -102,7 +102,7 @@ jobs:
                   retention-days: 7
 
     build-dashboard:
-        runs-on: ubuntu-latest
+        runs-on: runcloud-standard-4
         # Builds the frontend from source only; no repo or registry writes.
         permissions:
             contents: read
@@ -187,7 +187,7 @@ jobs:
 
     push-manifest:
         needs: [build-images]
-        runs-on: ubuntu-latest
+        runs-on: runcloud-standard-4
         # Creates the multi-arch manifests on Docker Hub and GHCR.
         permissions:
             contents: read
