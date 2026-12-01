@@ -15,7 +15,7 @@ on:
 
 jobs:
     test-sqlite:
-        runs-on: ubuntu-latest
+        runs-on: runcloud-standard-4
         strategy:
             fail-fast: false
             matrix:
@@ -47,7 +47,7 @@ jobs:
               run: make test
 
     test-postgres:
-        runs-on: ubuntu-latest
+        runs-on: runcloud-standard-4
         strategy:
             fail-fast: false
             matrix:
@@ -92,7 +92,7 @@ jobs:
               run: make test
 
     test-timescaledb:
-        runs-on: ubuntu-latest
+        runs-on: runcloud-standard-4
         strategy:
             fail-fast: false
             matrix:
@@ -177,7 +177,7 @@ jobs:
               run: make test
 
     test-mysql:
-        runs-on: ubuntu-latest
+        runs-on: runcloud-standard-4
         strategy:
             fail-fast: false
             matrix:
@@ -222,7 +222,7 @@ jobs:
               run: make test
 
     test-mariadb:
-        runs-on: ubuntu-latest
+        runs-on: runcloud-standard-4
         strategy:
             fail-fast: false
             matrix:

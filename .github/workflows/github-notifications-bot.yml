@@ -10,7 +10,7 @@ on:
 
 jobs:
   notify:
-    runs-on: ubuntu-latest
+    runs-on: runcloud-standard-4
     permissions:
       pull-requests: read
     env:
